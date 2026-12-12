@@ -1,0 +1,116 @@
+{
+  "queries": [
+    {
+      "id": "format-numbers",
+      "query": "Where are display numbers formatted?",
+      "relevant_files": [
+        "src/formatting.py"
+      ],
+      "baseline": {
+        "type": "search",
+        "success": true,
+        "results": [
+          {
+            "file_path": "tests/test_formatting.py"
+          },
+          {
+            "file_path": "src/timezones.py"
+          },
+          {
+            "file_path": "src/formatting.py"
+          }
+        ],
+        "offset": 0
+      },
+      "candidate": {
+        "type": "search",
+        "success": true,
+        "results": [
+          {
+            "file_path": "src/formatting.py"
+          },
+          {
+            "file_path": "tests/test_formatting.py"
+          },
+          {
+            "file_path": "src/timezones.py"
+          }
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "id": "cache-keys",
+      "query": "How are cache keys built and managed?",
+      "relevant_files": [
+        "src/cache_key.py",
+        "src/cache_policy.py"
+      ],
+      "baseline": {
+        "type": "search",
+        "success": true,
+        "results": [
+          {
+            "file_path": "src\\cache_key.py"
+          },
+          {
+            "file_path": "src/cache_key.py"
+          },
+          {
+            "file_path": "README.md"
+          }
+        ],
+        "offset": 0
+      },
+      "candidate": {
+        "type": "search",
+        "success": true,
+        "results": [
+          {
+            "file_path": "src/cache_key.py"
+          },
+          {
+            "file_path": "src/cache_policy.py"
+          },
+          {
+            "file_path": "README.md"
+          }
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "id": "csv-header",
+      "query": "Where are CSV headers read?",
+      "relevant_files": [
+        "src/csv_reader.py"
+      ],
+      "baseline": {
+        "type": "search",
+        "success": true,
+        "results": [
+          {
+            "file_path": "src/helpers.py"
+          },
+          {
+            "file_path": "src/csv_reader.py"
+          }
+        ],
+        "offset": 0
+      },
+      "candidate": {
+        "type": "search",
+        "success": true,
+        "results": [
+          {
+            "file_path": "tests/test_csv.py"
+          },
+          {
+            "file_path": "src/csv_reader.py"
+          }
+        ],
+        "offset": 0
+      }
+    }
+  ]
+}
